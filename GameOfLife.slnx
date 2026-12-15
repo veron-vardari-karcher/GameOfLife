@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Konsole/">
+    <Project Path="Konsole/GameOfLife.csproj" />
+  </Folder>
+  <Project Path="GameOfLife.Tests/GameOfLife.Tests.csproj" />
+</Solution>
