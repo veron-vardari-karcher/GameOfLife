@@ -1,6 +1,6 @@
 using System;
 
-namespace GameOfLife.Game;
+namespace GameOfLife.CLI.Game;
 
 public class PlayingField
 {

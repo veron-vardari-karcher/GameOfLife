@@ -1,7 +1,4 @@
-using System;
-using System.Data;
-
-namespace GameOfLife.Game;
+namespace GameOfLife.CLI.Game;
 
 public class Cell
 {

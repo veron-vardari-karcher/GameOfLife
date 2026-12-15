@@ -1,5 +1,5 @@
 ﻿
-using GameOfLife.Game;
+using GameOfLife.CLI.Game;
 namespace GameOfLife.Tests.Game;
 
 public class PlayingFieldTests

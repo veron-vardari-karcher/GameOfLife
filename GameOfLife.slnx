@@ -1,6 +1,6 @@
 <Solution>
-  <Folder Name="/Konsole/">
-    <Project Path="Konsole/GameOfLife.csproj" />
+  <Folder Name="/GameOfLife.CLI/">
+    <Project Path="src/GameOfLife.CLI/GameOfLife.CLI.csproj" />
   </Folder>
-  <Project Path="GameOfLife.Tests/GameOfLife.Tests.csproj" />
+  <Project Path="test/GameOfLife.Tests/GameOfLife.Tests.csproj" />
 </Solution>

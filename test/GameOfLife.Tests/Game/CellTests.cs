@@ -1,4 +1,4 @@
-using GameOfLife.Game;
+using GameOfLife.CLI.Game;
 
 namespace GameOfLife.Tests.Game;
 
@@ -16,8 +16,5 @@ public class CellTests
 
         //assert hier reagiert man auf das ergebnis 
         Assert.Equal(expected, cell.IsAlive);
-
     }
 }
-
-
