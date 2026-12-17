@@ -14,9 +14,6 @@ public class Cell
         this.column = column;
     }
 
-
-
-
 }
 
 
